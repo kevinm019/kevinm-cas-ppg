@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kevin M Portfolio</title>
+<style>
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+background: #f5f7fa;
+color: #333;
+display: flex;
+flex-direction: column;
+align-items: center;
+min-height: 100vh;
+}
+
+header {
+background-color: #4a90e2;
+width: 100%;
+padding: 20px 0;
+text-align: center;
+color: white;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main {
+max-width: 700px;
+width: 90%;
+background: white;
+margin: 40px 0;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 0 15px rgba(74, 144, 226, 0.3);
+}
+
+h1 {
+margin-top: 0;
+font-weight: 700;
+}
+
+p {
+line-height: 1.6;
+font-size: 18px;
+}
+
+ul {
+list-style: none;
+padding: 0;
+margin: 20px 0;
+}
+
+ul li {
+background: #e1ecff;
+margin-bottom: 10px;
+padding: 10px 15px;
+border-radius: 4px;
+font-weight: 600;
+color: #2a5db0;
+width: fit-content;
+}
+
+button {
+background-color: #4a90e2;
+color: white;
+border: none;
+padding: 12px 25px;
+font-size: 16px;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+margin-top: 20px;
+display: block;
+}
+
+button:hover {
+background-color: #357abd;
+}
+
+footer {
+margin-top: auto;
+padding: 15px 0;
+font-size: 14px;
+color: #777;
+text-align: center;
+width: 100%;
+background: #eee;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Kevin M</h1>
+<p>Web Developer & Designer</p>
+</header>
+
+<main>
+<section>
+<h2>About Me</h2>
+<p>Hello! I'm Kevin M, a passionate web developer who loves crafting beautiful and functional websites. I enjoy working with modern web technologies to bring ideas to life.</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<ul>
+<li>HTML5 & CSS3</li>
+<li>JavaScript (ES6+)</li>
+<li>Responsive Design</li>
+<li>Basic React.js</li>
+</ul>
+</section>
+
+<button id="contactBtn">Contact Me</button>
+</main>
+
+<footer>
+&copy; 2025 Kevin M. All rights reserved.
+</footer>
+
+<script>
+document.getElementById('contactBtn').addEventListener('click', () => {
+alert('Feel free to contact me at 24bscit019.cas@ppg.edu.in');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+document.addEventListener("DOMContentLoaded", () => {
+const container = document.createElement("div");
+container.className = "kevin-container";
+document.body.appendChild(container);
+
+const name = "Kevin";
+
+// Create a span for each letter
+for (let i = 0; i < name.length; i++) {
+const span = document.createElement("span");
+span.textContent = name[i];
+span.className = "letter";
+span.style.animationDelay = `${i * 0.2}s`;
+container.appendChild(span);
+}
+
+// Optional: Show an alert after the animation
+setTimeout(() => {
+console.log(`Hello, ${name}!`);
+}, name.length * 200 + 1000);
+});
